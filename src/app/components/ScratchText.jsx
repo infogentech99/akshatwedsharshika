@@ -221,7 +221,7 @@ export default function ScratchText({ onReveal }) {
       const scratched = transparent / (width * height);
 
       // Reveal after 40%
-      if (scratched > 0.4) {
+      if (scratched > 0.3) {
         reveal();
       }
     };

@@ -15,8 +15,6 @@ export default function SecondSection() {
           className="w-full mt-10"
         />
 
-      
-
         <section className="w-full px-4 md:px-6 pt-8 mt-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto">
             <div className="bg-[url('/assets/rsvp_bg.webp')] bg-no-repeat bg-cover rounded-xl px-6 py-5 min-h-[360px] flex flex-col items-center text-center">
@@ -28,59 +26,57 @@ export default function SecondSection() {
                 Click the link to RSVP
               </p>
               <img
-            src="/assets/whatsapp.png"
-            alt="Wedding Logo"
-            className="w-1/7 mt-3"
-          />
+                src="/assets/whatsapp.png"
+                alt="Wedding Logo"
+                className="w-1/7 mt-3"
+              />
             </div>
           </div>
         </section>
 
-       
         <p className="text-[12px] md:text-2xl text-[#A26700] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center px-8 mt-25">
-         Your Style Guide to Our Wedding Festivities
+          Your Style Guide to Our Wedding Festivities
         </p>
         <h2 className="text-[#A26700] playfair-display text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-2">
           Dress to Celebrate
         </h2>
 
+        <div className="flex flex-col justify-center items-center w-full mt-6">
+          <img
+            src="/assets/wardrobe2.webp"
+            alt="Wedding Wardrobe 1"
+            className="w-2/3 mt-3"
+          />
 
- <div className="flex flex-col justify-center items-center w-full mt-6">
-  <img
-    src="/assets/wardrobe2.webp"
-    alt="Wedding Wardrobe 1"
-    className="w-2/3 mt-3"
-  />
+          <img
+            src="/assets/wardrobe4.webp"
+            alt="Wedding Wardrobe 2"
+            className="w-2/3 mt-5"
+          />
+          <img
+            src="/assets/wardrobe1.webp"
+            alt="Wedding Wardrobe3"
+            className="w-2/3 mt-7"
+          />
+          <img
+            src="/assets/wardrobe3.webp"
+            alt="Wedding Wardrobe3"
+            className="w-2/3 mt-7"
+          />
+        </div>
 
-  <img
-    src="/assets/wardrobe4.webp"
-    alt="Wedding Wardrobe 2"
-    className="w-2/3 mt-5"
-  />
-  <img
-    src="/assets/wardrobe1.webp"
-    alt="Wedding Wardrobe3"
-    className="w-2/3 mt-7"
-  />
-   <img
-    src="/assets/wardrobe3.webp"
-    alt="Wedding Wardrobe3"
-    className="w-2/3 mt-7"
-  />
-</div>
-
-<h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-22 px-4">
-         Celebrations are sweeter when shared with loved ones.
+        <h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-22 px-4">
+          Celebrations are sweeter when shared with loved ones.
         </h2>
-<h2 className="text-[#A26700] playfair-display text-center md:text-xl text-[14px] lg:text-[30px] leading-tight mt-4 px-4">
-         As Akshat & Harshika begin their forever, we invite you to be a part of the happiness, laughter and
-memories that make this occasion truly special.
+        <h2 className="text-[#A26700] playfair-display text-center md:text-xl text-[14px] lg:text-[30px] leading-tight mt-4 px-4">
+          As Akshat & Harshika begin their forever, we invite you to be a part
+          of the happiness, laughter and memories that make this occasion truly
+          special.
         </h2>
-<h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-4 px-4">
-        Much love, Dadke <br/>& <br/>Nanke Parivar
+        <h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-4 px-4">
+          Much love, Dadke <br />& <br />
+          Nanke Parivar
         </h2>
-
-
 
         <div className="flex flex-col justify-center items-center md:mt-22 mt-12">
           <a

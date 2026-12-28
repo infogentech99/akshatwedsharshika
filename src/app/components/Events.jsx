@@ -212,7 +212,7 @@ export default function Events() {
         {/* Wedding Ceremony */}
         <div className="flex flex-col items-center justify-center">
             <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-center bg-no-repeat   overflow-hidden  md:w-150">
-            <div className="flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6 mb-6 mt-10">
+            <div className="flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6  mt-10 -mb-18">
               <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center ">
                 Wedding Ceremony
               </p>
@@ -260,7 +260,7 @@ export default function Events() {
               <img
                 src="/assets/wedding_bottom.webp"
                 alt="Wedding Logo"
-                className="w-full rounded-b-[8px]"
+                className="w-full"
               />
             </Reveal>
           </div>
