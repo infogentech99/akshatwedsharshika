@@ -9,51 +9,76 @@ import { EffectCards } from "swiper/modules";
 export default function Story() {
   const [activeIndex, setActiveIndex] = useState(0);
   const testimonial = [
-    "/assets/image_n3.jpg",
-     "/assets/image_n4.jpg",
-     "/assets/image_n2.jpg",
-    "/assets/image_n1.jpg",
+    "/assets/image_p.jpg",
+     "/assets/image_p2.jpg",
+     "/assets/image_p3.jpg",
+    "/assets/image_p4.jpg",
+    "/assets/image_p5.png",
+    "/assets/image_p6.jpg",
+    "/assets/image_p7.jpg",
+    "/assets/image_p8.jpg",
+    // "/assets/image_p9.jpg",
   ];
 
   const stories = [
     {
       description:
-        "Somewhere between conversations and shared playlists, a friendship began. Little did we know, we were writing the first pages of our favourite story.",
+        "Out of all the people, places and possibilities… somehow, it had to be you!",
     },
     {
       description:
-        "Music, long drives and, most importantly, coffee! We discovered a shared love for life’s little joys and found ourselves enjoying them even more together.",
+        "Some romance, some drama, unlimited bakwaas. That's their kind of happily ever after!",
     },
     {
       description:
-        "He had a little secret — he had a crush on me! He took a chance, asked me out, and I said yes. Best decision of my life.",
+        "He had a question, she had a dream, and together they made a memory!",
     },
     {
       description:
-        "From friends to forever, our journey has been filled with laughter, adventures and countless cups of coffee. Now, we’re ready for our most beautiful chapter yet.",
+        "Every love story has its magical moment. This one came with a ring and a very important question!",
+    },
+    {
+      description:
+        "One is the drama, the other is the audience. Together, they're the entire entertainment industry!",
+    },
+    {
+      description:
+        "Because this isn't the happily-ever-after ending. It's the beginning of their favourite adventure!",
+    },
+    {
+      description:
+        "Two hearts, one commitment and a Roka that made everything official!",
+    },
+    {
+      description:
+        "One brings the charm, the other brings the chaos. Together, they make quite a blockbuster!",
+    },
+      {
+      description:
+        "Promising to love each other endlessly and annoy each other professionally!",
     },
   ];
 
   return (
-    <div className="text-center mt-32">
-      <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold">
+    <div className="text-center mt-19">
+      <p className="text-[12px] md:text-2xl text-[#A26700] jacques-francois-regular uppercase tracking-[4px] font-semibold">
         A Glimpse of Our Journey
       </p>
-      <h2 className="text-[#5A4D33] parisienne-regular text-center md:text-4xl text-[38px] lg:text-[60px] leading-tight mt-2">
+      <h2 className="text-[#A26700] playfair-display text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-8 italic">
         Our Story
       </h2>
 
-      <div className="my-6 flex w-full items-center justify-center gap-4">
+      <div className="mb-6 mt-3 flex w-full items-center justify-center gap-4">
         <span className="h-px w-11 bg-gradient-to-r from-transparent to-[#d9a64e]" />
         <span className="text-lg leading-none text-[#b97b17]">✦</span>
         <span className="h-px w-11 bg-gradient-to-l from-transparent to-[#d9a64e]" />
       </div>
-      <p className="mt-4 text-[14px] md:text-[18px] leading-relaxed text-[#5A4D33] jacques-francois-regular">
-        The Beginnig of us
+      <p className="mt-4 text-[14px] md:text-[18px] leading-relaxed text-[#A26700] playfair-display px-4 md:px-12">
+       From little conversations to endless memories, from silly moments to meaningful promises, every
       </p>
 
-      <p className="mt-2 jacques-francois-regular text-[14px] md:text-[24px]  uppercase tracking-[4px]  text-[#5A4D33CC]  text-center">
-        ✦ Swipe to flip ✦
+      <p className="mt-4 jacques-francois-regular text-[14px] md:text-[24px]  uppercase  text-[#8D6B2D]  text-center">
+        ✦ SWIPE TO EXPLORE OUR MEMORIES ✦
       </p>
 
       <div className="mt-10 flex justify-center items-center overflow-visible px-4">
@@ -65,7 +90,7 @@ export default function Story() {
           onSlideChange={(swiper) => setActiveIndex(swiper.activeIndex)}
           style={{
             width: "min(78vw, 360px)",
-            height: "530px",
+            height: "485px",
             overflow: "visible",
           }}
         >
@@ -100,8 +125,8 @@ export default function Story() {
 
                   <span className="w-10 h-[1px] bg-[#A99F8A]" />
                 </div>
-                {/* Text inside the border */}
-                <div className="flex flex-1 items-center justify-center px-3 text-center">
+              
+                <div className="flex items-center justify-center px-3 text-center mt-4">
                   <p className="text-[14px] leading-[1.5] text-[#5A4D33] jacques-francois-regular">
                     {stories[index]?.description}
                   </p>

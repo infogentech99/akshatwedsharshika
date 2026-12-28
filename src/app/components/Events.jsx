@@ -43,100 +43,55 @@ export default function Events() {
   return (
     <>
       <div className="px-6 mt-32">
-        <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center">
+        <p className="text-[12px] md:text-2xl text-[#A26700] playfair-display uppercase tracking-[4px] font-semibold text-center">
           The Celebrations Unfold
         </p>
-        <h2 className="text-[#5A4D33] parisienne-regular text-center md:text-4xl text-[38px] lg:text-[60px] leading-tight mt-2">
+        <h2 className="text-[#A26700] playfair-display text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-2">
           Sacred Ceremonies
         </h2>
-
-{/* Bhajan Sandhya */}
-  <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/bhajan_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
-           
-           
-           <Reveal from="top" className="w-full">
-          
-                <img
-                  src="/assets/bhajan_top.webp"
-                  alt="Reception Left"
-                  className="w-full"
-                />
-
-            
-            </Reveal>
-           
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  text-center font-bold">
-                Divine Musical Evening
-              </p>
-              <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
-               Bhajan Sandhya
-              </h2>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-               Friday, 15th January 2027 
-              </p>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-               SB CASTLE
-              </p>
-              <p className="text-[#5e3d22] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                123/772, B Part, near SB CARS, <br/>
-                 Fazalganj, Kanpur, Uttar Pradesh
-              </p>
-
-              <div className="flex flex-col items-center justify-center">
-                <a
-                  href="https://maps.app.goo.gl/x67yGwJ4Fc62DnYv8"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
-                >
-                  Get Direction
-                </a>
-              </div>
-            </div>
-
-            <Reveal from="bottom">
-              <img
-                src="/assets/bhajan_bottom.webp"
-                alt="Wedding Logo"
-                className="w-full rounded-b-[8px]"
-              />
-            </Reveal>
-          </div>
+        <div className="mb-6 mt-3 flex w-full items-center justify-center gap-4">
+          <span className="h-px w-11 bg-gradient-to-r from-transparent to-[#d9a64e]" />
+          <span className="text-lg leading-none text-[#b97b17]">✦</span>
+          <span className="h-px w-11 bg-gradient-to-l from-transparent to-[#d9a64e]" />
         </div>
 
-
-
-
-        {/* Ring Ceremony */}
+        {/* Ring */}
         <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/ring_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 md:mt-0 md:my-6 mb-6 mt-12">
-              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#5A4D33] parisienne-regular  tracking-[2px] text-center font-bold">
-                The Golden Promise
+          {/* <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/ring_bg.webp')] bg-cover bg-no-repeat  border-4 rounded-xl border-[#C39F59] mt-8 md:w-150"> */}
+          <div className="flex scroll-mt-6 flex-col justify-center items-center 
+  bg-[url('/assets/ring_bg.webp')] bg-cover bg-center bg-no-repeat
+  border-5 rounded-xl overflow-hidden border-[#C39F59]
+  mt-8 md:w-150">
+          
+            <Reveal from="top" className="w-full">
+              <img
+                src="/assets/ring_top.webp"
+                alt="Reception Left"
+                className="w-full"
+              />
+            </Reveal>
+
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] playfair-display italic text-center">
+              Ring Ceremony
               </p>
-              <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
-                Ring Ceremony
-              </h2>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-               Sunday, 31st January 2027 
+             
+              <p className="text-[#8D6B2D] playfair-display text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
+              25th feb 2027 <br/> 5:00 PM
               </p>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                NEELAM ORCHID
+              <p className="text-[#A26700] playfair-display text-[15px] md:text-base lg:text-[25px] py-1">
+               Swarnbhoomi Party Lawns & Banquet
               </p>
-              <p className="text-[#5e3d22] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Bithoor Road, Opposite Sudhanshu Ashram, Kalyanpur, New Kanpur
-                City, <br />
-                Kanpur, Uttar Pradesh – 209217.
+              <p className="text-[#8D6B2D] playfair-display  text-[14px] md:text-base lg:text-[25px] text-center">
+              Location: 7th Milestone, near Khareswar Mandir, <br/>Khair Road / Bannadevi, Aligarh, Uttar Pradesh.
               </p>
 
               <div className="flex flex-col items-center justify-center">
                 <a
-                  href="https://maps.app.goo.gl/HbEvEbCSeMdftMxB6"
+                  href="https://maps.app.goo.gl/G6ut9rwhmbtWuEgy8"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
+                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center playfair-display tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
                 </a>
@@ -153,42 +108,39 @@ export default function Events() {
           </div>
         </div>
 
-        {/* Haldi & Mehendi */}
-        <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/haldi_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
+
+{/* Haldi Utsav */}
+         <div className="flex flex-col items-center justify-center">
+          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/haldi_bg.png')] bg-cover bg-no-repeat  border-5 rounded-xl overflow-hidden border-[#C39F59] mt-8 md:w-150">
             <Reveal from="top" className="w-full">
               <img
-                src="/assets/haldi_top.png"
-                alt="Wedding Logo"
-                className="w-1/3"
+                src="/assets/haldi_top.webp"
+                alt="Reception Left"
+                className="w-full"
               />
             </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 md:mt-0  mt-6">
-              <p className="  text-[#5A4D33] parisienne-regular  tracking-[2px] text-center  text-[30px] md:text-5xl lg:text-[50px] font-bold">
-                The Henna Soiree
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] playfair-display italic text-center">
+              Haldi Utsav
               </p>
-              <h2 className="text-[#A97100] jacques-francois-regular  text-[20px] md:text-xl">
-                Haldi & Mehendi
-              </h2>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-                Monday, 1st February 2027
+             
+              <p className="text-[#8D6B2D] playfair-display text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
+              26th feb 2027 <br/> 11:00 AM
               </p>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                NEELAM ORCHID
+              <p className="text-[#A26700] playfair-display text-[15px] md:text-base lg:text-[25px] py-1">
+               Green Leaves Farm & Restaurant
               </p>
-              <p className="text-[#5e3d22] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Bithoor Road, Opposite Sudhanshu Ashram, Kalyanpur, New Kanpur
-                City, <br />
-                Kanpur, Uttar Pradesh – 209217.
+              <p className="text-[#8D6B2D] playfair-display  text-[14px] md:text-base lg:text-[25px] text-center">
+               Location: Near Amolik Chowk,<br/>Greater Faridabad, Haryana
               </p>
 
               <div className="flex flex-col items-center justify-center">
                 <a
-                  href="https://maps.app.goo.gl/HbEvEbCSeMdftMxB6"
+                  href="https://maps.app.goo.gl/G6ut9rwhmbtWuEgy8"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
+                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center playfair-display tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
                 </a>
@@ -204,42 +156,40 @@ export default function Events() {
             </Reveal>
           </div>
         </div>
+      
 
-        {/* Cocktail Evening */}
-        <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/cocktail_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
+{/* Jashn- e - bahar */}
+         <div className="flex flex-col items-center justify-center">
+          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/jasn_bg.png')] bg-cover bg-no-repeat  border-5 rounded-xl overflow-hidden border-[#C39F59] mt-8 md:w-150">
             <Reveal from="top" className="w-full">
               <img
-                src="/assets/cocktail_top.webp"
-                alt="Wedding Logo"
-                className="ml-auto block w-1/3"
+                src="/assets/jasn_top.webp"
+                alt="Reception Left"
+                className="w-full"
               />
             </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 ">
-              <p className=" text-[30px] md:text-5xl lg:text-[50px] font-bold text-white parisienne-regular  tracking-[2px] text-center">
-                The Grand Affair
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] playfair-display italic text-center">
+              Jashn- e - bahar
               </p>
-              <h2 className="text-[#FFDD53] jacques-francois-regular text-[20px] md:text-xl">
-                Cocktail Evening
-              </h2>
-              <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-                Monday, 1st February 2027
+             
+              <p className="text-[#8D6B2D] playfair-display text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
+              27th feb 2027 <br/> 6:00 PM
               </p>
-              <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                ETERNITY
+              <p className="text-[#A26700] playfair-display text-[15px] md:text-base lg:text-[25px] py-1">
+               Hotel Sarovar Portico, Crystal Hall
               </p>
-              <p className="text-white jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Araji No. 595, 637, New Kanpur, Near Singhpur Roundabout /
-                Mandhana Barrage Road, Uttar Pradesh – 208017.
+              <p className="text-[#8D6B2D] playfair-display  text-[14px] md:text-base lg:text-[25px] text-center">
+               Location: Shooting Range Road, <br/>Surajkund, Faridabad, Haryana
               </p>
 
               <div className="flex flex-col items-center justify-center">
                 <a
-                  href="https://maps.app.goo.gl/F719bCPA9HnGmNmt8"
+                  href="https://maps.app.goo.gl/Hg33RaB7ajHJ8Wyv7"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
+                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center playfair-display tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
                 </a>
@@ -248,7 +198,7 @@ export default function Events() {
 
             <Reveal from="bottom">
               <img
-                src="/assets/cocktail_bottom.webp"
+                src="/assets/jasn_bottom.webp"
                 alt="Wedding Logo"
                 className="w-full rounded-b-[8px]"
               />
@@ -256,41 +206,39 @@ export default function Events() {
           </div>
         </div>
 
-        {/* Wedding Ceremony */}
-        <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
-            <Reveal from="top" className="w-full">
-              <img
-                src="/assets/wedding_top.png"
-                alt="Wedding Logo"
-                className="ml-auto block w-1/3"
-              />
-            </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 ">
-              <p className=" text-[30px] md:text-5xl lg:text-[50px] font-bold text-[#5A4D33] parisienne-regular  text-center">
-                The Sacred Beginning
+{/* Wedding Ceremony */}
+         <div className="flex flex-col items-center justify-center">
+          {/* <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl overflow-hidden border-[#C39F59] mt-8 md:w-150"> */}
+          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-center bg-no-repeat border-5 rounded-xl overflow-hidden border-[#C39F59] mt-8 md:w-150">
+            <div className="flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6 mb-6 mt-10">
+              <p className="  text-[30px] md:text-5xl lg:text-[50px] text-[#A26700] playfair-display italic text-center">
+              Wedding Ceremony
               </p>
-              <h2 className="text-[#A97100] jacques-francois-regular text-[20px] md:text-xl text-center">
-                Wedding Ceremony
-              </h2>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-                Tuesday, 2nd February 2027
+             
+              <p className="text-[#8D6B2D] playfair-display text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
+              28th feb 2027 <br/> Sehra bandi: 3:30 PM and <br/>Departure of Baraat: 5:00 PM
               </p>
-              <p className="text-[#5A4D33] jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                ETERNITY
+              <p className="text-[#A26700] playfair-display text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+              Urban Inn Hotels,
               </p>
-              <p className="text-[#5A4D33] jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Araji No. 595, 637, New Kanpur, Near Singhpur Roundabout /
-                Mandhana Barrage Road, Uttar Pradesh – 208017.
+              <p className="text-[#8D6B2D] playfair-display text-[14px] md:text-base lg:text-[25px] text-center">
+              Sec-87 Faridabad
+ Assembly of Baraat : 7:00 PM
               </p>
-
+              
+              <p className="text-[#A26700] playfair-display text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+              Venue:<br/> The Wedding Planet Banquet
+              </p>
+<p className="text-[#8D6B2D] playfair-display  text-[14px] md:text-base lg:text-[25px] text-center">
+               Location: behind STELLAR JEEVAN, Sector 1, Aimnabad, Bisrakh Jalalpur, Greater Noida, Bisrakh Jalalpur, Uttar Pradesh 
+              </p>
               <div className="flex flex-col items-center justify-center">
                 <a
-                  href="https://maps.app.goo.gl/F719bCPA9HnGmNmt8"
+                  href="https://maps.app.goo.gl/K5TnwJZfEi7btGKZ9"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
+                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center playfair-display tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
                 >
                   Get Direction
                 </a>
@@ -301,71 +249,16 @@ export default function Events() {
               <img
                 src="/assets/wedding_bottom.webp"
                 alt="Wedding Logo"
-                className="w-full rounded-b-[8px] mt-14"
+                className="w-full rounded-b-[8px]"
               />
             </Reveal>
           </div>
         </div>
 
-        {/* Wedding Reception */}
-        <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/reception_bg.webp')] bg-cover bg-no-repeat  border-5 rounded-xl border-[#C39F59] mt-8 md:w-150">
-            <Reveal from="top" className="w-full">
-              <div className="flex w-full flex-row items-start justify-between">
-                <img
-                  src="/assets/reception_top_left.png"
-                  alt="Reception Left"
-                  className="w-1/3"
-                />
 
-                <img
-                  src="/assets/reception_top_right.png"
-                  alt="Reception Right"
-                  className="w-1/3"
-                />
-              </div>
-            </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:px-20 px-6 ">
-              <p className=" text-[30px] md:text-5xl lg:text-[50px] font-bold text-white parisienne-regular  tracking-[2px] text-center">
-                Jashn-E-Neersaga
-              </p>
-              <h2 className="text-[#845900] jacques-francois-regular text-[20px] md:text-xl">
-                Wedding Reception
-              </h2>
-              <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] mt-2">
-                Tuesday, 2nd February 2027
-              </p>
-              <p className="text-white jacques-francois-regular text-[15px] md:text-base lg:text-[25px] py-1">
-                NEELAM ORCHID
-              </p>
-              <p className="text-white jacques-francois-regular  text-[14px] md:text-base lg:text-[25px] text-center">
-                Bithoor Road, Opposite Sudhanshu Ashram, Kalyanpur, New Kanpur
-                City, <br />
-                Kanpur, Uttar Pradesh – 209217.
-              </p>
-
-              <div className="flex flex-col items-center justify-center">
-                <a
-                  href="https://maps.app.goo.gl/HbEvEbCSeMdftMxB6"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
-                >
-                  Get Direction
-                </a>
-              </div>
-            </div>
-
-            <Reveal from="bottom">
-              <img
-                src="/assets/reception_bottom.webp"
-                alt="Wedding Logo"
-                className="w-full rounded-b-[8px] mt-12"
-              />
-            </Reveal>
-          </div>
-        </div>
+   
+      
       </div>
     </>
   );

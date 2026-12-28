@@ -1,91 +1,86 @@
-import RSVP from "./RSVP";
-
+import Events from "./Events";
 export default function SecondSection() {
-  const weddingInfo = [
-    {
-      title: "Drop Your Wishes",
-      image: "/assets/blessing.webp",
-      description:
-        "Leave your heartfelt wishes and blessings for the couple as they begin their beautiful journey together. ❤️",
-    },
-    // {
-    //   title: "Parking",
-    //   image: "/assets/parking.png",
-    //   description:
-    //     "Convenient parking arrangements will be available at the wedding venue for all our guests.",
-    // },
-    // {
-    //   title: "Gifts",
-    //   image: "/assets/gift.png",
-    //   description:
-    //     "Your presence, love and blessings are the most precious gifts we could ever receive.",
-    // },
-  ];
-
   return (
     <>
       <div
         className=" w-full
-    bg-[#faf4e8]
-     bg-[url('/assets/second_bg.webp')]
-  
-    bg-top bg-no-repeat
-    bg-[length:100%_auto]
-    lg:bg-[length:100%_auto]"
+    bg-[#fce2c5]
+    
+   "
       >
-        <RSVP />
+        <Events />
+        <img
+          src="/assets/events_bottom.webp"
+          alt="Wedding Logo"
+          className="w-full mt-10"
+        />
 
-        {/* <p className="text-[12px] md:text-2xl text-[#5A4D33] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center mt-20">
-          GUEST INFORMATION
-        </p>
-        <h2 className="text-[#5A4D33] parisienne-regular text-center md:text-4xl text-[30px] lg:text-[60px] leading-tight mt-2">
-          Your Guide to the Celebration
-        </h2> */}
+      
 
         <section className="w-full px-4 md:px-6 pt-8 mt-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto">
-            {weddingInfo.map((item, index) => (
-              <div
-                key={index}
-                className="bg-[#F9F4E9]/90 border border-[#D9C9A9] rounded-xl px-6 py-5 min-h-[220px] flex flex-col items-center text-center shadow-sm"
-              >
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-[85px] h-[65px] object-contain mb-2"
-                />
+            <div className="bg-[url('/assets/rsvp_bg.webp')] bg-no-repeat bg-cover rounded-xl px-6 py-5 min-h-[355px] flex flex-col items-center text-center">
+              <h3 className="playfair-display text-[24px] tracking-wider italic text-[#A26700] leading-7 mt-22 px-16">
+                Awaiting the Pleasure of Your Company
+              </h3>
 
-                <h3 className="text-[19px] tracking-[0.12em] text-[#5A4D33] jacques-francois-regular mb-3">
-                  {item.title}
-                </h3>
-
-                <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#5A4D33] jacques-francois-regular m-0 max-w-[280px]">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+              <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#A26700] playfair-display m-0 max-w-[280px] mt-4">
+                Click the link to RSVP
+              </p>
+              <img
+            src="/assets/whatsapp.png"
+            alt="Wedding Logo"
+            className="w-1/7 mt-3"
+          />
+            </div>
           </div>
         </section>
 
-        <div className="flex flex-col justify-center items-center my-14">
-          <img
-            src="/assets/shiva_img.webp"
-            alt="Wedding Logo"
-            className="w-1/3"
-          />
-        </div>
-        <p className="text-[27px] md:text-4xl text-[#5A4D33] jacques-francois-regular tracking-[4px] text-center ">
-          Blessed Beginnings
+       
+        <p className="text-[12px] md:text-2xl text-[#A26700] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center px-8 mt-25">
+         Your Style Guide to Our Wedding Festivities
         </p>
-        <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[12px] lg:text-[20px] leading-tight mt-2 px-2">
-          May the divine blessings of Shiv and Parvati fill our celebration with
-          love, harmony, prosperity and a lifetime of togetherness.
+        <h2 className="text-[#A26700] playfair-display text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-2">
+          Dress to Celebrate
         </h2>
 
-        <h2 className="text-[#5A4D33]  jacques-francois-regular text-center md:text-xl text-[12px] lg:text-[20px] leading-tight mt-12 px-2">
-          Our families are excited that you are able to join us in celebrating
-          what we hope will be one of the happiest days of our lives.{" "}
+
+ <div className="flex flex-col justify-center items-center w-full mt-6">
+  <img
+    src="/assets/wardrobe2.webp"
+    alt="Wedding Wardrobe 1"
+    className="w-2/3 mt-3"
+  />
+
+  <img
+    src="/assets/wardrobe4.webp"
+    alt="Wedding Wardrobe 2"
+    className="w-2/3 mt-5"
+  />
+  <img
+    src="/assets/wardrobe1.webp"
+    alt="Wedding Wardrobe3"
+    className="w-2/3 mt-7"
+  />
+   <img
+    src="/assets/wardrobe3.webp"
+    alt="Wedding Wardrobe3"
+    className="w-2/3 mt-7"
+  />
+</div>
+
+<h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-22 px-4">
+         Celebrations are sweeter when shared with loved ones.
         </h2>
+<h2 className="text-[#A26700] playfair-display text-center md:text-xl text-[14px] lg:text-[30px] leading-tight mt-4 px-4">
+         As Akshat & Harshika begin their forever, we invite you to be a part of the happiness, laughter and
+memories that make this occasion truly special.
+        </h2>
+<h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-4 px-4">
+        Much love, Dadke & Nanke Parivar
+        </h2>
+
+
 
         <div className="flex flex-col justify-center items-center md:mt-22 mt-12">
           <a

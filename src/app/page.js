@@ -70,7 +70,7 @@ export default function Home() {
           e.stopPropagation();
           started ? toggleMusic() : startMusic();
         }}
-        className="fixed top-4 right-4 z-50 bg-[#5A4D33] text-white px-3 py-2 rounded-xl text-xl"
+        className="fixed top-4 right-4 z-50 bg-[#A26700] text-white px-3 py-2 rounded-xl text-xl"
       >
         {playing ? "⏸" : "▶"}
       </button>
@@ -92,10 +92,10 @@ export default function Home() {
               behavior: "smooth",
             });
           }}
-          className="flex flex-col items-center gap-2 text-[#5A4D33]"
+          className="flex flex-col items-center gap-2 text-[#A26700]"
           aria-label="Scroll down to explore"
         >
-          <span className="flex h-12 w-5 items-center justify-center rounded-full border-2 border-[#5A4D33]  cursor-pointer">
+          <span className="flex h-12 w-5 items-center justify-center rounded-full border-2 border-[#A26700]  cursor-pointer">
             <svg
               width="24"
               height="24"
@@ -111,14 +111,21 @@ export default function Home() {
             </svg>
           </span>
 
-          <span className="animate-pulse text-[10px] tracking-[1px] poppins-bold  font-bold text-[#5A4D33]">
+          <span className="animate-pulse text-[10px] tracking-[1px] poppins-bold  font-bold text-[#A26700]">
             SCROLL <br /> DOWN
           </span>
         </button>
       </div>
 
       <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-          <IntroVideo />
+          <video
+          src="/assets/priyanka.webm"
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="block w-full h-[950px] md:h-auto lg:h-auto object-cover"
+        /> {/* <IntroVideo /> */}
         <HeroSection />
         <SecondSection />
       </div>
