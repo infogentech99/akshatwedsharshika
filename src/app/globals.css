@@ -2,6 +2,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Parisienne&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
 @import "tailwindcss";
 :root {
   --background: #ffffff;
@@ -55,6 +57,12 @@ body {
   font-family: "Parisienne", cursive;
 }
 
+
+.great-vibes-regular {
+  font-family: "Great Vibes", cursive;}
+
+.eb-garamond {
+  font-family: "EB Garamond", serif;}
 
 .playfair-display{
   font-family: "Playfair Display", serif;}

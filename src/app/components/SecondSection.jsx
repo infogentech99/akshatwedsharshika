@@ -77,7 +77,7 @@ export default function SecondSection() {
 memories that make this occasion truly special.
         </h2>
 <h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-4 px-4">
-        Much love, Dadke & Nanke Parivar
+        Much love, Dadke <br/>& <br/>Nanke Parivar
         </h2>
 
 
