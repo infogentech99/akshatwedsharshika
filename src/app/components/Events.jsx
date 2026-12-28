@@ -78,14 +78,14 @@ export default function Events() {
               </p>
 
               <p className="text-[#8D6B2D] eb-garamond text-[16px] md:text-base lg:text-[25px] mt-2 text-center">
-                25th feb 2027 <br /> 5:00 PM <br/> (Followed by Dinner)
+                25th feb 2027 <br /> 5:00 PM <br /> (Followed by Dinner)
               </p>
               <p className="text-[#A26700] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1">
                 Swarnbhoomi Party Lawns & Banquet
               </p>
               <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
-                7th Milestone, near Khareswar Mandir, Khair Road /
-                Bannadevi, Aligarh, Uttar Pradesh.
+                7th Milestone, near Khareswar Mandir, Khair Road / Bannadevi,
+                Aligarh, Uttar Pradesh.
               </p>
 
               <div className="flex flex-col items-center justify-center">
@@ -211,18 +211,18 @@ export default function Events() {
 
         {/* Wedding Ceremony */}
         <div className="flex flex-col items-center justify-center">
-            <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-center bg-no-repeat   overflow-hidden  md:w-150">
+          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-center bg-no-repeat   overflow-hidden  md:w-150">
             <div className="flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6  mt-10 -mb-18">
               <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center ">
                 Wedding Ceremony
               </p>
 
               <p className="text-[#7e5406] eb-garamond text-[16px] md:text-base lg:text-[25px] mt-2 text-center">
-                28th feb 2027 
+                28th feb 2027
               </p>
               <p className="text-[#7e5406] eb-garamond text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
                 Sehra bandi: 3:30 PM and <br />
-                Departure of Baraat: 5:00 PM 
+                Departure of Baraat: 5:00 PM
               </p>
               <p className="text-[#7e5406] eb-garamond text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
                 From Venue:
@@ -237,7 +237,7 @@ export default function Events() {
               <p className="text-[#7e5406] eb-garamond text-[15px] md:text-base lg:text-[25px] py-1 text-center">
                 Venue:
               </p>
-               <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 text-center">
+              <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 text-center">
                 The Wedding Planet Banquet
               </p>
               {/* <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
