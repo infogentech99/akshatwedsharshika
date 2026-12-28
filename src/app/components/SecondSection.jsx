@@ -19,7 +19,7 @@ export default function SecondSection() {
 
         <section className="w-full px-4 md:px-6 pt-8 mt-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto">
-            <div className="bg-[url('/assets/rsvp_bg.webp')] bg-no-repeat bg-cover rounded-xl px-6 py-5 min-h-[355px] flex flex-col items-center text-center">
+            <div className="bg-[url('/assets/rsvp_bg.webp')] bg-no-repeat bg-cover rounded-xl px-6 py-5 min-h-[360px] flex flex-col items-center text-center">
               <h3 className="playfair-display text-[24px] tracking-wider italic text-[#A26700] leading-7 mt-22 px-16">
                 Awaiting the Pleasure of Your Company
               </h3>
