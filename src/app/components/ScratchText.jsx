@@ -179,7 +179,7 @@ export default function ScratchText({ onReveal }) {
           "#EFAF24",
           "#EFAF24",
           "#EFAF24",
-           "#EFAF24",
+          "#EFAF24",
           "#EFAF24",
           "#EFAF24",
         ],
