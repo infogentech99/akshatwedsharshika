@@ -83,7 +83,7 @@ export default function Events() {
                Swarnbhoomi Party Lawns & Banquet
               </p>
               <p className="text-[#8D6B2D] playfair-display  text-[14px] md:text-base lg:text-[25px] text-center">
-              Location: 7th Milestone, near Khareswar Mandir, <br/>Khair Road / Bannadevi, Aligarh, Uttar Pradesh.
+              Location: 7th Milestone, near Khareswar Mandir, Khair Road / Bannadevi, Aligarh, Uttar Pradesh.
               </p>
 
               <div className="flex flex-col items-center justify-center">
