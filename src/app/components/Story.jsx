@@ -9,54 +9,56 @@ import { EffectCards } from "swiper/modules";
 export default function Story() {
   const [activeIndex, setActiveIndex] = useState(0);
   const testimonial = [
+    "/assets/image_p2.jpg",
+    "/assets/image_p3.jpg",
+    "/assets/image_p7.jpg",
     "/assets/image_p.jpg",
-     "/assets/image_p2.jpg",
-     "/assets/image_p3.jpg",
     "/assets/image_p4.jpg",
     "/assets/image_p5.png",
     "/assets/image_p6.jpg",
-    "/assets/image_p7.jpg",
+
     "/assets/image_p8.jpg",
-    // "/assets/image_p9.jpg",
+  
   ];
 
   const stories = [
     {
       description:
-        "Out of all the people, places and possibilities… somehow, it had to be you!",
+        
+        "He asked, she screamed, and forever got a little closer.",
     },
     {
       description:
-        "Some romance, some drama, unlimited bakwaas. That's their kind of happily ever after!",
+    
+        "A little more than a promise, a little closer to forever... our Roka, our first official step towards a lifetime together.",
     },
     {
       description:
-        "He had a question, she had a dream, and together they made a memory!",
+      
+        "From making it official to making memories, our love story found its favourite backdrop",
+    },
+
+    {
+      description:
+          "Some moments don't need a perfect pose, just the right person to make you feel like the happiest version of yourself."
     },
     {
       description:
-        "Every love story has its magical moment. This one came with a ring and a very important question!",
+           "A thousand sunsets, a million memories, and still choosing you.",
     },
     {
       description:
-        "One is the drama, the other is the audience. Together, they're the entire entertainment industry!",
+         "What began with a question, now begins a beautiful journey of two families and one forever."
     },
     {
       description:
-        "Because this isn't the happily-ever-after ending. It's the beginning of their favourite adventure!",
+       "In a word full of fleeting moments, we found something worth holiding on to"
     },
     {
       description:
-        "Two hearts, one commitment and a Roka that made everything official!",
+        "You are not just the person I fell in love with, but the person I want to grow through life with.",
     },
-    {
-      description:
-        "One brings the charm, the other brings the chaos. Together, they make quite a blockbuster!",
-    },
-      {
-      description:
-        "Promising to love each other endlessly and annoy each other professionally!",
-    },
+   
   ];
 
   return (
@@ -74,7 +76,8 @@ export default function Story() {
         <span className="h-px w-11 bg-gradient-to-l from-transparent to-[#d9a64e]" />
       </div>
       <p className="mt-4 text-[14px] md:text-[18px] leading-relaxed text-[#A26700] playfair-display px-4 md:px-12">
-       From little conversations to endless memories, from silly moments to meaningful promises, every
+        From little conversations to endless memories, from silly moments to
+        meaningful promises, every
       </p>
 
       <p className="mt-4 jacques-francois-regular text-[14px] md:text-[24px]  uppercase  text-[#8D6B2D]  text-center">
@@ -125,7 +128,7 @@ export default function Story() {
 
                   <span className="w-10 h-[1px] bg-[#A99F8A]" />
                 </div>
-              
+
                 <div className="flex items-center justify-center px-3 text-center mt-4">
                   <p className="text-[14px] leading-[1.5] text-[#5A4D33] jacques-francois-regular">
                     {stories[index]?.description}

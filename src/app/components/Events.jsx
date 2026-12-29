@@ -57,8 +57,7 @@ export default function Events() {
 
         {/* Ring */}
         <div className="flex flex-col items-center justify-center">
-          {/* <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/ring_bg.webp')] bg-cover bg-no-repeat  border-4 rounded-xl   mt-8 md:w-150"> */}
-          <div
+            <div
             className="flex scroll-mt-6 flex-col justify-center items-center 
   bg-[url('/assets/ring_bg.webp')] bg-cover bg-center bg-no-repeat
     overflow-hidden  
@@ -72,21 +71,18 @@ export default function Events() {
               />
             </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6  -mt-10">
               <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
                 Ring Ceremony
               </p>
 
-              <p className="text-[#8D6B2D] eb-garamond text-[16px] md:text-base lg:text-[25px] mt-2 text-center">
-                25th feb 2027 <br /> 5:00 PM <br /> (Followed by Dinner)
+              <p className="text-[#8D6B2D] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+                25th Feb 2027 <br /> 5:00 PM <br /> (Followed by Dinner)
               </p>
-              <p className="text-[#A26700] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#A26700] great-vibes-regular text-[20px] md:text-base lg:text-[25px] pt-2">
                 Swarnbhoomi Party Lawns & Banquet
               </p>
-              <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
-                7th Milestone, near Khareswar Mandir, Khair Road / Bannadevi,
-                Aligarh, Uttar Pradesh.
-              </p>
+             
 
               <div className="flex flex-col items-center justify-center">
                 <a
@@ -112,7 +108,11 @@ export default function Events() {
 
         {/* Haldi Utsav */}
         <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/haldi_bg.png')] bg-cover bg-no-repeat    overflow-hidden  md:w-150">
+          <div 
+          className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/haldi_bg.webp')] bg-[length:100%_80%] bg-no-repeat overflow-hidden md:w-150"
+        >
+          
+          
             <Reveal from="top" className="w-full">
               <img
                 src="/assets/haldi_top.webp"
@@ -121,22 +121,18 @@ export default function Events() {
               />
             </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
-              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 ">
+              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#AF630E] great-vibes-regular text-center">
                 Haldi Utsav
               </p>
 
-              <p className="text-[#8D6B2D] eb-garamond text-[16px] md:text-base lg:text-[25px] mt-2 text-center">
-                26th feb 2027 <br /> 11:00 AM
+              <p className="text-[#AF630E] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+                26th Feb 2027 <br /> 11:00 AM  <br /> (Followed by Lunch)
               </p>
-              <p className="text-[#A26700] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1">
+              <p className="text-[#AF630E] great-vibes-regular text-[20px] md:text-base lg:text-[25px] pt-2">
                 Green Leaves Farm & Restaurant
               </p>
-              <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
-                Location: Near Amolik Chowk,
-                <br />
-                Greater Faridabad, Haryana
-              </p>
+             
 
               <div className="flex flex-col items-center justify-center">
                 <a
@@ -154,7 +150,7 @@ export default function Events() {
               <img
                 src="/assets/haldi_bottom.webp"
                 alt="Wedding Logo"
-                className="w-full rounded-b-[8px]"
+                className="w-full"
               />
             </Reveal>
           </div>
@@ -162,7 +158,7 @@ export default function Events() {
 
         {/* Jashn- e - bahar */}
         <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/jasn_bg.png')] bg-cover bg-no-repeat    overflow-hidden  md:w-150">
+          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/jasn_bg.webp')] bg-cover bg-no-repeat    overflow-hidden  md:w-150">
             <Reveal from="top" className="w-full">
               <img
                 src="/assets/jasn_top.webp"
@@ -171,15 +167,15 @@ export default function Events() {
               />
             </Reveal>
 
-            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 -mt-10">
-              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
+            <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 pb-6">
+              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-white great-vibes-regular text-center">
                 Jashn- e - bahar
               </p>
 
-              <p className="text-[#8D6B2D] eb-garamond text-[16px] md:text-base lg:text-[25px] mt-2 text-center">
-                27th feb 2027 <br /> 6:00 PM
+              <p className="text-white cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+                27th Feb 2027 <br /> 6:00 PM  <br /> (Followed by Dinner)
               </p>
-              <p className="text-[#A26700] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1">
+              <p className="text-white great-vibes-regular text-[20px] md:text-base lg:text-[25px] pt-2">
                 Hotel Sarovar Portico, Crystal Hall
               </p>
               {/* <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
@@ -210,61 +206,76 @@ export default function Events() {
         </div>
 
         {/* Wedding Ceremony */}
-        <div className="flex flex-col items-center justify-center">
-          <div className="flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-center bg-no-repeat   overflow-hidden  md:w-150">
-            <div className="flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6  mt-10 -mb-18">
-              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center ">
-                Wedding Ceremony
-              </p>
+     <div className="flex flex-col items-center justify-center">
+  <div className="relative flex scroll-mt-6 flex-col justify-center items-center bg-[url('/assets/wedding_bg.webp')] bg-cover bg-center bg-no-repeat overflow-hidden md:w-150">
 
-              <p className="text-[#7e5406] eb-garamond text-[16px] md:text-base lg:text-[25px] mt-2 text-center">
-                28th feb 2027
-              </p>
-              <p className="text-[#7e5406] eb-garamond text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
-                Sehra bandi: 3:30 PM and <br />
-                Departure of Baraat: 5:00 PM
-              </p>
-              <p className="text-[#7e5406] eb-garamond text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
-                From Venue:
-              </p>
-              <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
-                Urban Inn Hotels,
-              </p>
-              <p className="text-[#7e5406] eb-garamond text-[14px] md:text-base lg:text-[25px] text-center">
-                Sec-87 Faridabad Assembly of Baraat : 7:00 PM
-              </p>
+    <Reveal from="top" className="w-full">
+      <img
+        src="/assets/wedding_top.webp"
+        alt="Reception Left"
+        className="w-full pointer-events-none"
+      />
+    </Reveal>
 
-              <p className="text-[#7e5406] eb-garamond text-[15px] md:text-base lg:text-[25px] py-1 text-center">
-                Venue:
-              </p>
-              <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 text-center">
-                The Wedding Planet Banquet
-              </p>
-              {/* <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
-                Location: behind STELLAR JEEVAN, Sector 1, Aimnabad, Bisrakh
-                Jalalpur, Greater Noida, Bisrakh Jalalpur, Uttar Pradesh
-              </p> */}
-              <div className="flex flex-col items-center justify-center">
-                <a
-                  href="https://maps.app.goo.gl/K5TnwJZfEi7btGKZ9"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
-                >
-                  Get Direction
-                </a>
-              </div>
-            </div>
+    <div className="relative z-10 flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6 mt-10 -mb-18">
 
-            <Reveal from="bottom">
-              <img
-                src="/assets/wedding_bottom.webp"
-                alt="Wedding Logo"
-                className="w-full"
-              />
-            </Reveal>
-          </div>
-        </div>
+      <p className="text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
+        Wedding Ceremony
+      </p>
+
+      <p className="text-[#7e5406] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+        28th Feb 2027
+      </p>
+
+      <p className="text-[#7e5406] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+        Sehra bandi: 3:30 PM and <br />
+        Departure of Baraat: 5:00 PM
+      </p>
+
+      <p className="text-[#7e5406] cormorant-upright-regular text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
+        From Venue:
+      </p>
+
+      <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
+        Urban Inn Hotels (Sec-87 Faridabad)
+      </p>
+
+      <p className="text-[#7e5406] cormorant-upright-regular text-[14px] md:text-base lg:text-[25px] text-center">
+        Assembly of Baraat
+      </p>
+
+      <p className="text-[#7e5406] cormorant-upright-regular text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+        Venue:
+      </p>
+
+      <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 text-center">
+        The Wedding Planet Banquet
+      </p>
+
+      {/* Get Direction Button */}
+      <div className="relative z-30 flex flex-col items-center justify-center">
+        <a
+          href="https://maps.app.goo.gl/K5TnwJZfEi7btGKZ9"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="relative z-30 mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
+        >
+          Get Direction
+        </a>
+      </div>
+
+    </div>
+
+    <Reveal from="bottom" className="relative z-0">
+      <img
+        src="/assets/wedding_bottom.webp"
+        alt="Wedding Logo"
+        className="w-full pointer-events-none"
+      />
+    </Reveal>
+
+  </div>
+</div>
       </div>
     </>
   );

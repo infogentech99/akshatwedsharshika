@@ -6,7 +6,6 @@ import MarriageCountdown from "./MarriageCountdown";
 import ScratchText from "./ScratchText";
 import Story from ".//Story";
 
-
 export default function HeroSection({ onSideChange }) {
   const [revealed, setRevealed] = useState(false);
 
@@ -25,11 +24,8 @@ export default function HeroSection({ onSideChange }) {
     bg-[length:100%_auto]
     lg:bg-[length:100%_auto]"
       />
-      
-     
 
-      <div className="relative z-10 flex w-full flex-1 flex-col items-center  pt-6 md:pt-10 pb-27">
-       
+      <div className="relative z-10 flex w-full flex-1 flex-col items-center  pt-6 md:pt-10 pb-23.5">
         <div className="mt-10 flex flex-col items-center text-center md:mt-8 lg:mt-12">
           <img
             src="/assets/om.png"
@@ -52,7 +48,7 @@ export default function HeroSection({ onSideChange }) {
             love and blessings.
           </p>
 
-          <p className="m-0 text-[36px] leading-[1.75] text-[#A26700] uppercase playfair-display">
+          <p className="m-0 text-[36px] leading-[1.75] text-[#A26700] font-semibold parisienne-regular">
             Akshat
           </p>
           <p className="-mt-2 text-[15px] leading-[1.4] tracking-[0.03em] text-[#8D6B2D] playfair-display">
@@ -61,7 +57,7 @@ export default function HeroSection({ onSideChange }) {
           <p className="mt-3 text-[30px] leading-[1.2] tracking-[0.03em] text-[#8D6B2D] playfair-display ">
             &
           </p>
-          <p className="m-0 text-[36px] leading-[1.75] text-[#A26700] uppercase playfair-display">
+          <p className="m-0 text-[36px] leading-[1.75] text-[#A26700] font-semibold parisienne-regular">
             Harshika
           </p>
           <p className="m-0 text-[15px] leading-[1.75] text-[#8D6B2D] playfair-display -mt-2">
@@ -84,8 +80,6 @@ export default function HeroSection({ onSideChange }) {
         )}
 
         <Story />
-
-       
       </div>
     </section>
   );

@@ -25,11 +25,20 @@ export default function SecondSection() {
               <p className="text-[15px] leading-[1.35] tracking-[0.02em] text-[#A26700] playfair-display m-0 max-w-[280px] mt-4">
                 Click the link to RSVP
               </p>
-              <img
-                src="/assets/whatsapp.png"
-                alt="Wedding Logo"
-                className="w-1/7 mt-3"
-              />
+              <div className="flex flex-col justify-center items-center">
+                <a
+                  href="https://wa.me/919818898596"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex justify-center"
+                >
+                  <img
+                    src="/assets/whatsapp.png"
+                    alt="WhatsApp"
+                    className="w-10 mt-3 cursor-pointer"
+                  />
+                </a>
+              </div>
             </div>
           </div>
         </section>
@@ -74,7 +83,8 @@ export default function SecondSection() {
           special.
         </h2>
         <h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-4 px-4">
-          Much love, Dadke <br />& <br />
+          Much love,
+          <br /> Dadke <br />& <br />
           Nanke Parivar
         </h2>
 

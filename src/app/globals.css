@@ -4,6 +4,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright&display=swap');
 @import "tailwindcss";
 :root {
   --background: #ffffff;
@@ -66,6 +67,11 @@ body {
 
 .playfair-display{
   font-family: "Playfair Display", serif;}
+
+
+
+  .cormorant-upright-regular {
+  font-family: "Cormorant Upright", serif;}
 
 @keyframes unrollParchmentSheet {
   0% {
