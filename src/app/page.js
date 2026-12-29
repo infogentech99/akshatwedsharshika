@@ -4,6 +4,7 @@ import { useEffect, useState, useRef } from "react";
 import HeroSection from "./components/HeroSection";
 import SecondSection from "./components/SecondSection";
 import IntroVideo from "./components/IntroVideo";
+import RoseHeroTemp from "./components/RoseHeroTemp";
 export default function Home() {
   const audioRef = useRef(null);
   const [started, setStarted] = useState(false);
@@ -125,7 +126,11 @@ export default function Home() {
           muted
           playsInline
           className="block w-full h-[950px] md:h-auto lg:h-auto object-cover"
-        /> {/* <IntroVideo /> */}
+        /> 
+         <div className="pointer-events-none fixed inset-0 z-20 h-screen w-screen">
+    <RoseHeroTemp />
+  </div>
+        <IntroVideo />
         <HeroSection />
         <SecondSection />
       </div>

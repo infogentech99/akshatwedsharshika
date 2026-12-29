@@ -14,6 +14,7 @@ export default function HeroSection({ onSideChange }) {
       id="home"
       className="relative flex min-h-screen w-full flex-col overflow-x-clip"
     >
+      
       {/* BACKGROUND */}
       <div
         className=" absolute inset-0 z-0 w-full
