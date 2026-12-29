@@ -14,7 +14,7 @@ export default function HeroSection({ onSideChange }) {
       id="home"
       className="relative flex min-h-screen w-full flex-col overflow-x-clip"
     >
-      
+
       {/* BACKGROUND */}
       <div
         className=" absolute inset-0 z-0 w-full
@@ -26,7 +26,7 @@ export default function HeroSection({ onSideChange }) {
     lg:bg-[length:100%_auto]"
       />
 
-      <div className="relative z-10 flex w-full flex-1 flex-col items-center  pt-6 md:pt-10 pb-23.5">
+      <div className="relative z-10 flex w-full flex-1 flex-col items-center  pt-6 md:pt-10 pb-32.5">
         <div className="mt-10 flex flex-col items-center text-center md:mt-8 lg:mt-12">
           <img
             src="/assets/om.png"

@@ -66,7 +66,7 @@ export default function Story() {
       <p className="text-[12px] md:text-2xl text-[#A26700] jacques-francois-regular uppercase tracking-[4px] font-semibold">
         A Glimpse of Our Journey
       </p>
-      <h2 className="text-[#A26700] playfair-display text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-8 italic">
+      <h2 className="text-[#A26700] great-vibes-regular text-center md:text-4xl text-[40px] lg:text-[60px] leading-tight mt-8">
         Our Story
       </h2>
 

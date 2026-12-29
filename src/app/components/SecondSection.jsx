@@ -18,7 +18,7 @@ export default function SecondSection() {
         <section className="w-full px-4 md:px-6 pt-8 mt-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 max-w-[1200px] mx-auto">
             <div className="bg-[url('/assets/rsvp_bg.webp')] bg-no-repeat bg-cover rounded-xl px-6 py-5 min-h-[360px] flex flex-col items-center text-center">
-              <h3 className="playfair-display text-[24px] tracking-wider italic text-[#A26700] leading-7 mt-22 px-16">
+              <h3 className="cormorant-upright-regular text-[24px] tracking-wider italic text-[#A26700] leading-7 mt-22 px-16">
                 Awaiting the Pleasure of Your Company
               </h3>
 
@@ -46,7 +46,7 @@ export default function SecondSection() {
         <p className="text-[12px] md:text-2xl text-[#A26700] jacques-francois-regular uppercase tracking-[4px] font-semibold text-center px-8 mt-25">
           Your Style Guide to Our Wedding Festivities
         </p>
-        <h2 className="text-[#A26700] playfair-display text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-2">
+        <h2 className="text-[#A26700] great-vibes-regular text-center md:text-4xl text-[40px] lg:text-[60px] leading-tight mt-4">
           Dress to Celebrate
         </h2>
 
@@ -82,7 +82,7 @@ export default function SecondSection() {
           of the happiness, laughter and memories that make this occasion truly
           special.
         </h2>
-        <h2 className="text-[#A26700] playfair-display text-center md:text-2xl text-[18px] lg:text-[34px] leading-tight mt-4 px-4">
+        <h2 className="text-[#A26700] cormorant-upright-regular text-center md:text-2xl text-[25px] lg:text-[34px] leading-tight mt-4 px-4">
           Much love,
           <br /> Dadke <br />& <br />
           Nanke Parivar

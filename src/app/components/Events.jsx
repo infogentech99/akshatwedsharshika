@@ -46,7 +46,7 @@ export default function Events() {
         <p className="text-[12px] md:text-2xl text-[#A26700] eb-garamond uppercase tracking-[4px] font-semibold text-center">
           The Celebrations Unfold
         </p>
-        <h2 className="text-[#A26700] eb-garamond text-center md:text-4xl text-[35px] lg:text-[60px] leading-tight mt-2">
+        <h2 className="text-[#A26700] great-vibes-regular text-center md:text-4xl text-[40px] lg:text-[60px] leading-tight mt-4">
           Sacred Ceremonies
         </h2>
         <div className="mb-6 mt-3 flex w-full items-center justify-center gap-4">
@@ -72,14 +72,14 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6  -mt-10">
-              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
+              <p className="  text-[40px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
                 Ring Ceremony
               </p>
 
-              <p className="text-[#8D6B2D] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+              <p className="text-[#8D6B2D] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px]  text-center leading-5">
                 25th Feb 2027 <br /> 5:00 PM <br /> (Followed by Dinner)
               </p>
-              <p className="text-[#A26700] great-vibes-regular text-[20px] md:text-base lg:text-[25px] pt-2">
+              <p className="text-[#A26700] great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-2">
                 Swarnbhoomi Party Lawns & Banquet
               </p>
              
@@ -122,14 +122,14 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 ">
-              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-[#AF630E] great-vibes-regular text-center">
+              <p className="  text-[40px] md:text-5xl lg:text-[50px] text-[#AF630E] great-vibes-regular text-center">
                 Haldi Utsav
               </p>
 
-              <p className="text-[#AF630E] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+              <p className="text-[#AF630E] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center leading-5">
                 26th Feb 2027 <br /> 11:00 AM  <br /> (Followed by Lunch)
               </p>
-              <p className="text-[#AF630E] great-vibes-regular text-[20px] md:text-base lg:text-[25px] pt-2">
+              <p className="text-[#AF630E] great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-3">
                 Green Leaves Farm & Restaurant
               </p>
              
@@ -168,14 +168,14 @@ export default function Events() {
             </Reveal>
 
             <div className="flex flex-col items-center rounded-2xl lg:py-12 lg:px-20 px-6 mb-6 pb-6">
-              <p className="  text-[36px] md:text-5xl lg:text-[50px] text-white great-vibes-regular text-center">
+              <p className="  text-[40px] md:text-5xl lg:text-[50px] text-white great-vibes-regular text-center">
                 Jashn- e - bahar
               </p>
 
-              <p className="text-white cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+              <p className="text-white cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center leading-5">
                 27th Feb 2027 <br /> 6:00 PM  <br /> (Followed by Dinner)
               </p>
-              <p className="text-white great-vibes-regular text-[20px] md:text-base lg:text-[25px] pt-2">
+              <p className="text-white great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-3">
                 Hotel Sarovar Portico, Crystal Hall
               </p>
               {/* <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
@@ -219,36 +219,36 @@ export default function Events() {
 
     <div className="relative z-10 flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6 mt-10 -mb-18">
 
-      <p className="text-[36px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
+      <p className="text-[40px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
         Wedding Ceremony
       </p>
 
-      <p className="text-[#7e5406] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+      <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
         28th Feb 2027
       </p>
 
-      <p className="text-[#7e5406] cormorant-upright-regular text-[17px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
+      <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] mt-2 text-center leading-5">
         Sehra bandi: 3:30 PM and <br />
         Departure of Baraat: 5:00 PM
       </p>
 
-      <p className="text-[#7e5406] cormorant-upright-regular text-[15px] md:text-base lg:text-[25px] mt-2 text-center">
+      <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] mt-2 text-center">
         From Venue:
       </p>
 
-      <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
+      <p className="text-[#7e5406] great-vibes-regular text-[24px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
         Urban Inn Hotels (Sec-87 Faridabad)
       </p>
 
-      <p className="text-[#7e5406] cormorant-upright-regular text-[14px] md:text-base lg:text-[25px] text-center">
+      <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center">
         Assembly of Baraat
       </p>
 
-      <p className="text-[#7e5406] cormorant-upright-regular text-[15px] md:text-base lg:text-[25px] py-1 text-center">
+      <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] py-1 text-center">
         Venue:
       </p>
 
-      <p className="text-[#7e5406] great-vibes-regular text-[20px] md:text-base lg:text-[25px] py-1 text-center">
+      <p className="text-[#7e5406] great-vibes-regular text-[24px] md:text-base lg:text-[25px] py-1 text-center">
         The Wedding Planet Banquet
       </p>
 
