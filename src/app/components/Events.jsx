@@ -79,8 +79,8 @@ export default function Events() {
               <p className="text-[#8D6B2D] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px]  text-center leading-5">
                 25th Feb 2027 <br /> 5:00 PM <br /> (Followed by Dinner)
               </p>
-              <p className="text-[#A26700] great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-2">
-                Swarnbhoomi Party Lawns & Banquet
+              <p className="text-[#A26700] great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-2 text-center">
+                Swarnbhoomi Party Lawns & Banquet <br/> (<span className="parisienne-regular ">A</span>ligarh)
               </p>
              
 
@@ -129,14 +129,14 @@ export default function Events() {
               <p className="text-[#AF630E] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center leading-5">
                 26th Feb 2027 <br /> 11:00 AM  <br /> (Followed by Lunch)
               </p>
-              <p className="text-[#AF630E] great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-3">
-                Green Leaves Farm & Restaurant
+              <p className="text-[#AF630E] great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-3 text-center">
+                Green Leaves Farm & Restaurant <br/>(Faridabad) 
               </p>
              
 
               <div className="flex flex-col items-center justify-center">
                 <a
-                  href="https://maps.app.goo.gl/G6ut9rwhmbtWuEgy8"
+                  href="https://maps.app.goo.gl/tJb7AQRCLwrVgYdY9"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 w-36 rounded-full border border-[#6F7558] bg-[#6F7558] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center eb-garamond tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
@@ -175,8 +175,8 @@ export default function Events() {
               <p className="text-white cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center leading-5">
                 27th Feb 2027 <br /> 6:00 PM  <br /> (Followed by Dinner)
               </p>
-              <p className="text-white great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-3">
-                Hotel Sarovar Portico, Crystal Hall
+              <p className="text-white great-vibes-regular text-[24px] md:text-base lg:text-[25px] pt-3 text-center">
+                Hotel Sarovar Portico, Crystal Hall <br/>(Faridabad) 
               </p>
               {/* <p className="text-[#8D6B2D] eb-garamond  text-[14px] md:text-base lg:text-[25px] text-center">
                 Location: Shooting Range Road, <br />
@@ -237,7 +237,7 @@ export default function Events() {
       </p>
 
       <p className="text-[#7e5406] great-vibes-regular text-[24px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
-        Urban Inn Hotels (Sec-87 Faridabad)
+        Urban Inn Hotels <br/> (Sec-87 Faridabad)
       </p>
 
       <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center">
@@ -249,7 +249,7 @@ export default function Events() {
       </p>
 
       <p className="text-[#7e5406] great-vibes-regular text-[24px] md:text-base lg:text-[25px] py-1 text-center">
-        The Wedding Planet Banquet
+        The Wedding Planet Banquet <br/> (Greater Noida)
       </p>
 
       {/* Get Direction Button */}
