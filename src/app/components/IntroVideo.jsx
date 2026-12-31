@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function IntroVideo({ onFinish }) {
+export default function IntroVideo({ onFinish, onStart }) {
   const videoRef = useRef(null);
   const [started, setStarted] = useState(false);
   const [hide, setHide] = useState(false);
@@ -40,6 +40,7 @@ export default function IntroVideo({ onFinish }) {
 
  const playVideo = async () => {
   if (!videoRef.current || started) return;
+  onStart?.();
   try {
     setStarted(true);
 

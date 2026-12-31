@@ -7,6 +7,7 @@ import IntroVideo from "./components/IntroVideo";
 import RoseHeroTemp from "./components/RoseHeroTemp";
 export default function Home() {
   const audioRef = useRef(null);
+  const backgroundVideoRef = useRef(null);
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
 
@@ -51,6 +52,16 @@ export default function Home() {
       } catch (err) {
         console.log("Audio play failed:", err);
       }
+    }
+  };
+
+  const startBackgroundVideo = async () => {
+    const video = backgroundVideoRef.current;
+    if (!video) return;
+    try {
+      await video.play();
+    } catch (err) {
+      console.error("Background video playback failed:", err);
     }
   };
 
@@ -120,6 +131,7 @@ export default function Home() {
 
       <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
           <video
+          ref={backgroundVideoRef}
           src="/assets/priyanka.webm"
           autoPlay
           loop
@@ -132,7 +144,7 @@ export default function Home() {
          <div className="pointer-events-none fixed inset-0 z-20 h-screen w-screen">
     <RoseHeroTemp />
   </div>
-        <IntroVideo />
+        <IntroVideo onStart={startBackgroundVideo} />
         <HeroSection />
         <SecondSection />
       </div>
