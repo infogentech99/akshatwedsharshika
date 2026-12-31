@@ -194,4 +194,25 @@ body {
       opacity: 0;
     }
   }
+
+  .hero-section-enter {
+    animation: heroSectionEnter 900ms ease-out both;
+  }
+
+  @keyframes heroSectionEnter {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-section-enter {
+      animation: none;
+    }
+  }
 }

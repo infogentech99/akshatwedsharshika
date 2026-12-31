@@ -12,7 +12,7 @@ export default function HeroSection({ onSideChange }) {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen w-full flex-col overflow-x-clip"
+      className="hero-section-enter relative flex min-h-screen w-full flex-col overflow-x-clip"
     >
 
       {/* BACKGROUND */}

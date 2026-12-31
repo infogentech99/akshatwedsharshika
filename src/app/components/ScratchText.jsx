@@ -15,7 +15,8 @@ export default function ScratchText({ onReveal }) {
     const canvas = canvasRef.current;
     if (!canvas) return;
 
-    const ctx = canvas.getContext("2d");
+    const ctx = canvas.getContext("2d", { willReadFrequently: true });
+    if (!ctx) return;
 
     const width = 320;
     const height = 70; // container height se match
@@ -230,18 +231,18 @@ export default function ScratchText({ onReveal }) {
       const rect = canvas.getBoundingClientRect();
       const scaleX = width / rect.width;
       const scaleY = height / rect.height;
-      const point = e.touches && e.touches.length ? e.touches[0] : e;
 
       return {
-        x: (point.clientX - rect.left) * scaleX,
-        y: (point.clientY - rect.top) * scaleY,
+        x: (e.clientX - rect.left) * scaleX,
+        y: (e.clientY - rect.top) * scaleY,
       };
     };
 
     const start = (e) => {
-      if (completed) return;
+      if (completed || !e.isPrimary || e.button !== 0) return;
 
       drawing = true;
+      canvas.setPointerCapture(e.pointerId);
 
       const pos = getPos(e);
 
@@ -267,24 +268,16 @@ export default function ScratchText({ onReveal }) {
       drawing = false;
     };
 
-    // Mouse
-    canvas.addEventListener("mousedown", start);
-    canvas.addEventListener("mousemove", move);
-    window.addEventListener("mouseup", end);
-
-    // Touch
-    canvas.addEventListener("touchstart", start, { passive: false });
-    canvas.addEventListener("touchmove", move, { passive: false });
-    window.addEventListener("touchend", end);
+    canvas.addEventListener("pointerdown", start);
+    canvas.addEventListener("pointermove", move);
+    canvas.addEventListener("pointerup", end);
+    canvas.addEventListener("pointercancel", end);
 
     return () => {
-      canvas.removeEventListener("mousedown", start);
-      canvas.removeEventListener("mousemove", move);
-      window.removeEventListener("mouseup", end);
-
-      canvas.removeEventListener("touchstart", start);
-      canvas.removeEventListener("touchmove", move);
-      window.removeEventListener("touchend", end);
+      canvas.removeEventListener("pointerdown", start);
+      canvas.removeEventListener("pointermove", move);
+      canvas.removeEventListener("pointerup", end);
+      canvas.removeEventListener("pointercancel", end);
     };
   }, []);
 
@@ -315,6 +308,7 @@ export default function ScratchText({ onReveal }) {
       <canvas
         ref={canvasRef}
         className="absolute inset-0 w-full h-full touch-none cursor-pointer"
+        style={{ touchAction: "none" }}
       />
 
       {/* Shine Animation */}
