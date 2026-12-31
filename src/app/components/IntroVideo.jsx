@@ -2,11 +2,19 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function IntroVideo({ onFinish, onStart }) {
+export default function IntroVideo({ onFinish, onComplete, onStart, onReady }) {
   const videoRef = useRef(null);
+  const readyCalledRef = useRef(false);
+  const endedRef = useRef(false);
   const [started, setStarted] = useState(false);
   const [hide, setHide] = useState(false);
   const [show, setShow] = useState(true);
+
+  const notifyReady = () => {
+    if (readyCalledRef.current) return;
+    readyCalledRef.current = true;
+    onReady?.();
+  };
 
   useEffect(() => {
     if (show) {
@@ -32,40 +40,56 @@ export default function IntroVideo({ onFinish, onStart }) {
   }, [show]);
 
   useEffect(() => {
-    // silently preload video in background so click-to-play feels instant
-    if (videoRef.current) {
-      videoRef.current.load();
+    const video = videoRef.current;
+    // Handle already-buffered/cached video before listeners attached
+    if (video && video.readyState >= 4) {
+      notifyReady();
+      return;
     }
+
+    // Fallback in case a browser (e.g. iOS Safari) defers video preload until interaction
+    const fallbackTimer = setTimeout(() => {
+      notifyReady();
+    }, 4000);
+
+    return () => clearTimeout(fallbackTimer);
   }, []);
 
- const playVideo = async () => {
-  if (!videoRef.current || started) return;
-  onStart?.();
-  try {
-    setStarted(true);
-
-    // videoRef.current.playbackRate = 1.0; 
-
-    await videoRef.current.play();
-  } catch (e) {
-    setStarted(false);
-    console.log(e);
-  }
-};
-
   const handleEnd = () => {
+    if (endedRef.current) return;
+    endedRef.current = true;
+    notifyReady();
+    onComplete?.();
     setHide(true);
     setTimeout(() => {
       setShow(false);
       onFinish?.();
-    }, 700 );
+    }, 700);
+  };
+
+  const playVideo = async () => {
+    const video = videoRef.current;
+    if (!video || started) return;
+    notifyReady();
+    onStart?.();
+    try {
+      setStarted(true);
+      await video.play();
+    } catch (e) {
+      console.log(e);
+      if (video.error) {
+        handleEnd();
+        return;
+      }
+      setStarted(false);
+    }
   };
 
   if (!show) return null;
   return (
     <div
       onClick={playVideo}
-      className={`fixed inset-0 z-[999999] cursor-pointer transition-opacity duration-700 ${
+      className={`fixed inset-0 z-[999999] cursor-pointer bg-[#faf4e8] transition-opacity duration-700 ${
         hide ? "opacity-0 pointer-events-none" : "opacity-100"
       }`}
       style={{ height: "100%" }}
@@ -77,6 +101,8 @@ export default function IntroVideo({ onFinish, onStart }) {
         webkit-playsinline="true"
         muted
         preload="auto"
+        onCanPlayThrough={notifyReady}
+        onError={notifyReady}
         onEnded={handleEnd}
         style={{
           position: "absolute",
@@ -89,7 +115,7 @@ export default function IntroVideo({ onFinish, onStart }) {
           pointerEvents: "none",
         }}
       >
-        <source src="/assets/hero_video.webm" type="video/mp4" />
+        <source src="/assets/hero_video.webm" type="video/webm" />
       </video>
     </div>
   );
