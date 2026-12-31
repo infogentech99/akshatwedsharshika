@@ -11,7 +11,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata= {
+export const metadata = {
   metadataBase: new URL("https://akshatwedsharshika.vercel.app/"),
 
   openGraph: {
@@ -25,7 +25,7 @@ export const metadata= {
         width: 1200,
         height: 630,
         alt: "Akshat & Harshika",
-      }, 
+      },
     ],
     type: "website",
   },
@@ -38,11 +38,12 @@ export const metadata= {
     images: ["/og.jpg"],
   },
 
- other: {
+  other: {
     "og:image:secure_url": "https://akshatwedsharshika.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 };
+
 
 export const viewport = {
   width: "device-width",

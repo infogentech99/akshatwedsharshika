@@ -172,9 +172,8 @@ export default function Home() {
         <div
           aria-hidden={!introFinished}
           inert={!introFinished ? true : undefined}
-          className={`flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black transition-opacity duration-700 ${
-            introFinished ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
-          }`}
+          className={`flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black transition-opacity duration-700 ${introFinished ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+            }`}
         >
           <video
             ref={backgroundVideoRef}

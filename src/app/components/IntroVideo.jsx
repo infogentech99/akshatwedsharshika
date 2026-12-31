@@ -89,9 +89,8 @@ export default function IntroVideo({ onFinish, onComplete, onStart, onReady }) {
   return (
     <div
       onClick={playVideo}
-      className={`fixed inset-0 z-[999999] cursor-pointer bg-[#faf4e8] transition-opacity duration-700 ${
-        hide ? "opacity-0 pointer-events-none" : "opacity-100"
-      }`}
+      className={`fixed inset-0 z-[999999] cursor-pointer bg-[#faf4e8] transition-opacity duration-700 ${hide ? "opacity-0 pointer-events-none" : "opacity-100"
+        }`}
       style={{ height: "100%" }}
     >
       <video

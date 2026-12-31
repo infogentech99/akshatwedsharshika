@@ -24,9 +24,6 @@ export default function ScratchText({ onReveal }) {
     canvas.width = width;
     canvas.height = height;
 
-    // ==========================
-    // GOLD FOIL BACKGROUND
-    // ==========================
 
     const drawLayer = () => {
       ctx.globalCompositeOperation = "source-over";
