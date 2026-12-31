@@ -217,7 +217,7 @@ export default function Events() {
       />
     </Reveal>
 
-    <div className="relative z-10 flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6 mt-10 -mb-18">
+    <div className="relative z-10 flex flex-col items-center rounded-xl lg:py-12 lg:px-20 px-6 -mt-8 -mb-34">
 
       <p className="text-[40px] md:text-5xl lg:text-[50px] text-[#A26700] great-vibes-regular text-center">
         Wedding Ceremony
@@ -236,19 +236,19 @@ export default function Events() {
         From Venue:
       </p>
 
-      <p className="text-[#7e5406] great-vibes-regular text-[24px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
+      <p className="text-[#7e5406] great-vibes-regular text-[22px] md:text-base lg:text-[25px] py-1 mt-2 text-center">
         Urban Inn Hotels <br/> (Sec-87 Faridabad)
       </p>
 
       <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] text-center">
-        Assembly of Baraat
+        Assembly of Baraat: 7:00 PM
       </p>
 
       <p className="text-[#7e5406] cormorant-upright-regular text-[19px] md:text-base lg:text-[25px] py-1 text-center">
         Venue:
       </p>
 
-      <p className="text-[#7e5406] great-vibes-regular text-[24px] md:text-base lg:text-[25px] py-1 text-center">
+      <p className="text-[#7e5406] great-vibes-regular text-[22px] md:text-base lg:text-[25px] py-1 text-center">
         The Wedding Planet Banquet <br/> (Greater Noida)
       </p>
 

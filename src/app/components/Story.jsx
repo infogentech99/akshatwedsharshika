@@ -77,7 +77,7 @@ export default function Story() {
       </div>
       <p className="mt-4 text-[14px] md:text-[18px] leading-relaxed text-[#A26700] playfair-display px-4 md:px-12">
         From little conversations to endless memories, from silly moments to
-        meaningful promises, every
+        meaningful promises,
       </p>
 
       <p className="mt-4 jacques-francois-regular text-[14px] md:text-[24px]  uppercase  text-[#8D6B2D]  text-center">
