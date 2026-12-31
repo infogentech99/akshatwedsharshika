@@ -125,6 +125,8 @@ export default function Home() {
           loop
           muted
           playsInline
+          webkit-playsinline="true"
+          preload="auto"
           className="block w-full h-[950px] md:h-auto lg:h-auto object-cover"
         /> 
          <div className="pointer-events-none fixed inset-0 z-20 h-screen w-screen">
